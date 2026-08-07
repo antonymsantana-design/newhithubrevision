@@ -1,2 +1,1 @@
-teste 01
-new test
+teste conflito novo
